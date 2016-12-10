@@ -2,8 +2,16 @@
 Calendar theme.
 
 ### Scene look:
-* Scene starts with day calendar page.  
+* Bulletin board with day calendar on top, and a digital photo frame below.  At bottom is a dialog box
+* Photo frame changes with pictures of previous outfits
+* top calendar page gets pulled off showing new page  (skip this is want to reduce animation)
+* Todays calendar page
+ * Day of the week
  * Has the title of the event for the day on it.  
+ * Positive quote pre-printed at the bottom of the calendar
+* dialog box fills in/scrolls with text.
+
+
 
 ### Brainstorming of days, events
 
