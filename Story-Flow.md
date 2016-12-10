@@ -1,3 +1,27 @@
+    {"CutSceneDialog":[
+        {"CalendarEvent":"Renfaire!", "Current":"It's been a long time since you've been to the renaissance faire, so you are super excited.", "Past":"Your outfit was worth remembering."},
+        {"CalendarEvent":"Visit grandparents", "Current":"They always get so excited to see you, maybe you'll wear something that excites you.", "Past":"Your grandparents praised your outfit."},
+        {"CalendarEvent":"Visit friends", "Current":"Feeling in a good mood to see your friends, what will show it?", "Past":"Everyone said you looked so joyful."},
+        {"CalendarEvent":"Museum day", "Current":"The art museum should be fun for a casual afternoon.", "Past":"Your outfit was so good that it could have been an exhibit."},
+        {"CalendarEvent":"Movie time", "Current":"Tickets for the hit film are in hand, you just have to look like a star.", "Past":"You were looking your best yesterday!"},
+        {"CalendarEvent":"Favorite outfit party", "Current":"It's like a costume party for the best style, yours!", "Past":"The party was great and you got so many compliments."},
+        {"CalendarEvent":"Video games with friends", "Current":"Before you create a character, what will your look be?", "Past":"Your outfit got rave reviews, 10 out of 10, worth a replay."},
+        {"CalendarEvent":"Workout", "Current":"It's time to get pumped, get moving, and get dressed for a workout! ", "Past":"Your look turned heads, and you're feeling great!"},
+        {"CalendarEvent":"Workday", "Current":"Work is maybe not the most fun, but you can dress optimistically.", "Past":"A great and productive day while dressed for success!"},
+        {"CalendarEvent":"Schoolday", "Current":"Thankfully the teacher lets you wear whatever your heart desires.", "Past":"A friend told you that your outfit was really classy."},
+        {"CalendarEvent":"Job interview", "Current":"They always say to dress for the job you want, and now is a great opportunity!", "Past":"You made a wonderful first-impression!"},
+        {"CalendarEvent":"Lounge at home", "Current":"There's only one person you have to impress today: you!", "Past":"Pat yourself on the back for another day well-dressed!"},
+        {"CalendarEvent":"Pajama party", "Current":"Today's a pajama party, and it's time to get dressed for the day!", "Past":"You make style look so easy you could do it in your sleep!"},
+        {"CalendarEvent":"Grocery day", "Current":"A casual day, but you can dress like the aisles are your catwalk!", "Past":"You were so keen at the store."},
+        {"CalendarEvent":"Watch the game", "Current":"Pick the right look and the right colors to root for your favorite team!", "Past":"The game was great, and your outfit was a real winner!"},
+        {"CalendarEvent":"Go to the moon", "Current":"It's the big day, your first trip to the moon!", "Past":"Your look was out of this world!"},
+        {"CalendarEvent":"Doctor appointment", "Current":"Your checkup is routine, but how you look is whatever you want it to be!", "Past":"You looked amazing, and feel fantastic!"},
+        {"CalendarEvent":"Zoo", "Current":"The animals won't notice what you wear, but you'll know.", "Past":"You looked as good as a penguin in a suit!"},
+        {"CalendarEvent":"Beach trip", "Current":"You've got a fun day at the beach coming up, and it's time to choose your look!", "Past":"You managed the perfect hot style for a hot day."}
+    ]}
+
+
+
 
 Calendar theme.
 
@@ -24,7 +48,7 @@ You're friends said your outfit yesterday was great
 
 * Renfaire
  * It's been a long time since you've been to the renaissance faire, so you are super excited.
- * You wore an outfit worth remembering.
+ * Your outfit was worth remembering.
 * Visiting grandparents
  * They always get so excited to see you, maybe you'll wear something that excites you.
  * Your grandparents praised your outfit.
