@@ -1,7 +1,11 @@
 
 Calendar theme.
 
-Brainstorming of themes, days, etc
+### Scene look:
+* Scene starts with day calendar page.  
+** Has the title of the event for the day on it.  
+
+### Brainstorming of days, events
 
 * Renfaire
 * Visiting grandparents
