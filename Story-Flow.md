@@ -3,7 +3,7 @@ Calendar theme.
 
 ### Scene look:
 * Scene starts with day calendar page.  
-** Has the title of the event for the day on it.  
+ * Has the title of the event for the day on it.  
 
 ### Brainstorming of days, events
 
