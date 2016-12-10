@@ -22,12 +22,12 @@ You're friends said your outfit yesterday was great
 
 ### Brainstorming of days, events
 
- * 
-
 * Renfaire
  * It's been a long time since you've been to the renaissance faire, so you are super excited.
  * You wore an outfit worth remembering.
 * Visiting grandparents
+ * They always get so excited to see you, maybe you'll wear something that excites you.
+ * Your grandparents praised your outfit.
 * Visiting friends
  * Feeling in a good mood to see your friends, what will show it?
  * Everyone said you looked so joyful.
@@ -52,11 +52,11 @@ You're friends said your outfit yesterday was great
  * 
  *
 * Work day
- * Maybe not a lot of fun, but you can dress optimistically.
+ * Work is maybe not the most fun, but you can dress optimistically.
  * A great and productive day while dressed for success!
 * School day
- *
- *
+ * Thankfully the teacher lets you wear whatever your heart desires.
+ * A friend told you that your outfit was really classy.
 * Job interview
  * They always say to dress for the job you want, and now is a great opportunity!
  * You made a wonderful first-impression!
@@ -68,21 +68,22 @@ You're friends said your outfit yesterday was great
  * You make style look so easy you could do it in your sleep!
 * grocery shopping
  * A casual day, but you can dress like the aisles are your catwalk!
- * 
+ * You were so keen at the store.
 * watching sports
  * Pick the right look and the right colors to root for your favorite team!
  * The game was great, and your outfit was a real winner!
 * go to the moon
- * 
+ * It's the big day, your first trip to the moon!
  * Your look was out of this world!
 * visit the doctor
  * Your checkup is routine, but how you look is whatever you want it to be!
  * You looked amazing, and feel fantastic!
 * going to the zoo
- * 
+ * The animals won't notice what you wear, but you'll know.
  * You looked as good as a penguin in a suit!
 * Trip to the beach
  * You've got a fun day at the beach coming up, and it's time to choose your look!
- * 
+ * You managed the perfect hot style for a hot day..
+
 
 
