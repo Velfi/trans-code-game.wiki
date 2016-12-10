@@ -45,20 +45,44 @@ You're friends said your outfit yesterday was great
  * Before you create a character, what will your look be?
  * Your outfit got rave reviews, 10 out of 10, worth a replay.
 * hackathon day
-* Workout/excercise
+* Workout/exercise
+ * It's time to get pumped, get moving, and get dressed for a workout! 
+ * Your look turned heads, and you're feeling great!
 * Walk in the park
+ * 
+ *
 * Work day
  * Maybe not a lot of fun, but you can dress optimistically.
  * A great and productive day while dressed for success!
 * School day
+ *
+ *
 * Job interview
+ * They always say to dress for the job you want, and now is a great opportunity!
+ * You made a wonderful first-impression!
 * Lounging at home
+ * There's only one person you have to impress today: you!
+ * Pat yourself on the back for another day well-dressed!
 * Pajama party
+ * Today's a pajama party, and it's time to get dressed for the day!
+ * You make style look so easy you could do it in your sleep!
 * grocery shopping
+ * A casual day, but you can dress like the aisles are your catwalk!
+ * 
 * watching sports
+ * Pick the right look and the right colors to root for your favorite team!
+ * The game was great, and your outfit was a real winner!
 * go to the moon
+ * 
+ * Your look was out of this world!
 * visit the doctor
+ * Your checkup is routine, but how you look is whatever you want it to be!
+ * You looked amazing, and feel fantastic!
 * going to the zoo
+ * 
+ * You looked as good as a penguin in a suit!
 * Trip to the beach
+ * You've got a fun day at the beach coming up, and it's time to choose your look!
+ * 
 
 
